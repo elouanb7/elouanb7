@@ -6,7 +6,7 @@
 </p>
 <br/>
 
-#### I'm *Elouan*, a 24 year-old FullStack Developer & Freelance from Nantes, France.
+#### I'm *Elouan*, a 23 year-old FullStack Developer & Freelance from Nantes, France.
 
 - 🚀 Building [Conance](https://conance.io), a SaaS platform for commission management
 - 💼 Freelance developer — web apps, SaaS tools & custom business solutions
