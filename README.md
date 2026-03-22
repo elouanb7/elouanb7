@@ -6,12 +6,14 @@
 </p>
 <br/>
 
-#### My name is *Elouan*, I'm a 22 years old *Developper*.
-- 🏦 I'm currently working as a part-time student in VueJS and Python full-stack development for [Datama](https://datama.io/), Nantes. 
-- ⚡ Proficient in **Python**, **Rust**, **Javascript** and a bunch of other stuff .
-- 💻 Currently getting better at Vue.
-- 💬 What's your favourite quote? Mine is : **It works on my computer.**
-- 📖 Languages: English-Français
+#### I'm *Elouan*, a 24 year-old FullStack Developer & Freelance from Nantes, France.
+
+- 🚀 Building [Conance](https://conance.io), a SaaS platform for commission management
+- 💼 Freelance developer — web apps, SaaS tools & custom business solutions
+- ⚡ Proficient in **Vue.js**, **Python (FastAPI)**, **Rust**, **TypeScript** and more
+- 🎓 Master EISI graduate, previously at [Datama](https://datama.io/), & [Cadden](https://cadden.fr/),
+- 💬 Favourite quote: **It works on my computer.**
+- 📖 Languages: English · Français
 <br/><br/>
 <h2> 📊 Skills </h2> 
 <p align="center">
