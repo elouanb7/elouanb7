@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Elouan</h1>
 <p align="center"> 
   <a href=#><img src="contributions.svg"></a>
-  <br/>Visitor's count<br/>
-  <img src="https://profile-counter.deno.dev/elouanb7/count.svg" alt="Key:: Visitor's Count" />
-</p>
+  <img src="https://github-widgets.elouanb7.com/api/views?username=elouanb7&theme=contributions&style=badge&pad=0&scale=1.3&icon=bolt" alt="Profile views"/></p>
 <br/>
 
 #### I'm *Elouan*, a 23 year-old FullStack Developer & Freelance from Nantes, France.
