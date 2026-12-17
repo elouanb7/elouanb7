@@ -9,7 +9,7 @@
 - 🚀 Building [Conance](https://conance.io), a SaaS platform for commission management
 - 💼 Freelance developer — web apps, SaaS tools & custom business solutions
 - ⚡ Proficient in **Vue.js**, **Python (FastAPI)**, **Rust**, **TypeScript** and more
-- 🎓 Master EISI graduate, previously at [Datama](https://datama.io/), & [Cadden](https://cadden.fr/),
+- 🎓 Master EISI graduate, previously at [Datama](https://datama.io/) & [Cadden](https://cadden.fr/)
 - 💬 Favourite quote: **It works on my computer.**
 - 📖 Languages: English · Français
 <br/><br/>
